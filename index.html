@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rythm Tourism</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-blue-600">
+                Rythm Tourism
+            </h1>
+
+            <ul class="flex gap-8 font-medium">
+                <li><a href="#" class="hover:text-blue-600">Home</a></li>
+                <li><a href="#" class="hover:text-blue-600">Destinations</a></li>
+                <li><a href="#" class="hover:text-blue-600">Packages</a></li>
+                <li><a href="#" class="hover:text-blue-600">About</a></li>
+                <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+        class="h-screen flex items-center justify-center text-white text-center"
+        style="
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size: cover;
+            background-position: center;
+        "
+    >
+        <div class="bg-black/50 p-10 rounded-xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                Explore the World
+            </h1>
+
+            <p class="text-xl mb-6">
+                Discover breathtaking destinations and unforgettable journeys.
+            </p>
+
+            <button
+                class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-lg text-lg font-semibold transition"
+            >
+                Start Exploring
+            </button>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="py-16 px-8">
+        <h2 class="text-4xl font-bold text-center mb-12">
+            Popular Destinations
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <img
+                    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                    class="w-full h-60 object-cover"
+                    alt="Paris"
+                >
+                <div class="p-5">
+                    <h3 class="text-2xl font-semibold">Paris</h3>
+                    <p class="text-gray-600 mt-2">
+                        Experience the beauty of the Eiffel Tower and French culture.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <img
+                    src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+                    class="w-full h-60 object-cover"
+                    alt="Tokyo"
+                >
+                <div class="p-5">
+                    <h3 class="text-2xl font-semibold">Tokyo</h3>
+                    <p class="text-gray-600 mt-2">
+                        A blend of tradition and futuristic innovation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <img
+                    src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"
+                    class="w-full h-60 object-cover"
+                    alt="Dubai"
+                >
+                <div class="p-5">
+                    <h3 class="text-2xl font-semibold">Dubai</h3>
+                    <p class="text-gray-600 mt-2">
+                        Luxury, adventure, and iconic skyscrapers await.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-blue-600 text-white py-16">
+        <div class="container mx-auto grid md:grid-cols-4 text-center gap-8">
+
+            <div>
+                <h2 class="text-4xl font-bold">100+</h2>
+                <p>Trips Completed</p>
+            </div>
+
+            <div>
+                <h2 class="text-4xl font-bold">50+</h2>
+                <p>Destinations</p>
+            </div>
+
+            <div>
+                <h2 class="text-4xl font-bold">500+</h2>
+                <p>Happy Travelers</p>
+            </div>
+
+            <div>
+                <h2 class="text-4xl font-bold">24/7</h2>
+                <p>Customer Support</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+        <p>&copy; 2026 Rythm Tourism. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
